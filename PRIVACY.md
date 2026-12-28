@@ -1,5 +1,7 @@
 # Lux — Privacy Policy / Политика конфиденциальности
 
+[Lux · English](https://artemleonich.github.io/lux-support/privacy.html)  ·  [Lux · Русский](https://artemleonich.github.io/lux-support/ru/privacy.html)
+
 Last updated / Обновлено: 25 September 2026 / 25 сентября 2026
 
 ## English

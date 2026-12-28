@@ -1,5 +1,7 @@
 # Lux — Support / Поддержка
 
+[Lux · English](https://artemleonich.github.io/lux-support/support.html)  ·  [Lux · Русский](https://artemleonich.github.io/lux-support/ru/support.html)
+
 Support for **Lux — Light & Color Tool** on iPhone and iPad.
 
 [Privacy Policy / Политика конфиденциальности](PRIVACY.md)

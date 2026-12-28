@@ -1,0 +1,96 @@
+# Lux for iPhone and iPad
+
+> Free screen light, mirror, camera and offline lighting coach by Artem Leonov. No subscription, login or advertising. Requires iOS or iPadOS 17 or later.
+
+- [App Store](https://apps.apple.com/us/app/id6759823028)
+- Price: Free. App ID: 6759823028. Interface languages: English, German, French, Spanish, Brazilian Portuguese, Russian, Japanese, Korean and Simplified Chinese.
+- Softbox, ring, adjustable brightness and warmth, lit mirror with freeze, 2× or 4× preview magnification, named presets and reversible Match the light suggestions.
+- Record up to one minute of round video or three minutes of standard video. Round exports are square video files up to 720×720 with black corners, not native video messages. Round photos are transparent PNGs. The teleprompter text stays off the recording.
+- Lighting Coach can use a photo or questions for a numbered plan, overhead view and practical steps. Photo analysis stays on device. Qwen3.5-2B is included, needs at least 8 GB RAM and sufficient free memory. Basic lighting plans remain available without it. Approximate installed size is 1.8 GB, varying by device and version.
+- Nearby light control pairs screens over a local network by a six-digit code. It controls light only. It does not trigger a camera.
+- Studio has six timed tools (10 seconds to one hour), gradients, light shapes, cinema effects and light painting. Other tools include a photo palette, eyedropper, HEX colors, favorites, a night light with sleep timer and a light meter.
+- Lighting advice and measurements are estimates. Read the photosensitivity warning before flashing effects.
+- Device data stays local unless you save or share. System backups, photo sync, sharing destinations and support email are governed separately.
+- [Full privacy policy](https://github.com/artemleonich/lux-support/blob/main/PRIVACY.md)
+
+## Website languages and guides
+
+### English (US)
+- [Lux — Ring light and selfie mirror for iPhone & iPad](https://artemleonich.github.io/lux-support/)
+- [Lux support for iPhone and iPad](https://artemleonich.github.io/lux-support/support.html)
+- [Lux privacy and on-device photo analysis](https://artemleonich.github.io/lux-support/privacy.html)
+- [Free screen ring light for iPhone and iPad](https://artemleonich.github.io/lux-support/guides/iphone-screen-ring-light.html)
+- [Round video with a teleprompter for Telegram and WhatsApp](https://artemleonich.github.io/lux-support/guides/round-video-telegram-whatsapp.html)
+- [Offline AI lighting with multiple iPhones and iPads](https://artemleonich.github.io/lux-support/guides/multi-iphone-studio-softbox-ai-lighting.html)
+
+### English (UK)
+- [Lux – Selfie lighting and circle videos for iPhone & iPad](https://artemleonich.github.io/lux-support/en-gb/)
+- [Lux help and recording tips for iPhone and iPad](https://artemleonich.github.io/lux-support/en-gb/support.html)
+- [How Lux handles your images and privacy](https://artemleonich.github.io/lux-support/en-gb/privacy.html)
+- [Use an iPhone display as a free selfie light](https://artemleonich.github.io/lux-support/en-gb/guides/iphone-screen-ring-light.html)
+- [Record a circle video for WhatsApp or Telegram](https://artemleonich.github.io/lux-support/en-gb/guides/round-video-telegram-whatsapp.html)
+- [Light a shoot with an offline coach and several iPhones](https://artemleonich.github.io/lux-support/en-gb/guides/multi-iphone-studio-softbox-ai-lighting.html)
+
+### Русский
+- [Lux — кольцевой свет и зеркало для iPhone и iPad](https://artemleonich.github.io/lux-support/ru/)
+- [Поддержка Lux для iPhone и iPad](https://artemleonich.github.io/lux-support/ru/support.html)
+- [Конфиденциальность Lux и анализ фото на устройстве](https://artemleonich.github.io/lux-support/ru/privacy.html)
+- [Как сделать кольцевую лампу из экрана iPhone](https://artemleonich.github.io/lux-support/ru/guides/iphone-screen-ring-light.html)
+- [Как снять видеокружок для Telegram и WhatsApp](https://artemleonich.github.io/lux-support/ru/guides/round-video-telegram-whatsapp.html)
+- [Свет из нескольких iPhone и iPad с ИИ-помощником](https://artemleonich.github.io/lux-support/ru/guides/multi-iphone-studio-softbox-ai-lighting.html)
+
+### Deutsch
+- [Lux – Ringlicht und Selfie-Spiegel für iPhone und iPad](https://artemleonich.github.io/lux-support/de/)
+- [Lux Support für iPhone und iPad](https://artemleonich.github.io/lux-support/de/support.html)
+- [Lux Datenschutz und lokale Fotoanalyse](https://artemleonich.github.io/lux-support/de/privacy.html)
+- [Das iPhone als kostenloses Ringlicht einrichten](https://artemleonich.github.io/lux-support/de/guides/iphone-screen-ring-light.html)
+- [Rundes Video für WhatsApp und Telegram auf dem iPhone](https://artemleonich.github.io/lux-support/de/guides/round-video-telegram-whatsapp.html)
+- [KI-Lichtplan und Softbox mit mehreren iPhones](https://artemleonich.github.io/lux-support/de/guides/multi-iphone-studio-softbox-ai-lighting.html)
+
+### Français
+- [Lux – Anneau lumineux et miroir pour iPhone et iPad](https://artemleonich.github.io/lux-support/fr/)
+- [Assistance Lux sur iPhone et iPad](https://artemleonich.github.io/lux-support/fr/support.html)
+- [Confidentialité et analyse locale des photos avec Lux](https://artemleonich.github.io/lux-support/fr/privacy.html)
+- [Créer un anneau lumineux gratuit avec son iPhone](https://artemleonich.github.io/lux-support/fr/guides/iphone-screen-ring-light.html)
+- [Vidéo ronde sur iPhone pour Telegram et WhatsApp](https://artemleonich.github.io/lux-support/fr/guides/round-video-telegram-whatsapp.html)
+- [Éclairage par IA et studio avec plusieurs iPhone](https://artemleonich.github.io/lux-support/fr/guides/multi-iphone-studio-softbox-ai-lighting.html)
+
+### Español (México)
+- [Lux – Aro de luz y espejo para iPhone y iPad](https://artemleonich.github.io/lux-support/es-mx/)
+- [Soporte de Lux para iPhone y iPad](https://artemleonich.github.io/lux-support/es-mx/support.html)
+- [Privacidad y análisis local de fotos en Lux](https://artemleonich.github.io/lux-support/es-mx/privacy.html)
+- [Cómo usar tu iPhone como aro de luz gratis](https://artemleonich.github.io/lux-support/es-mx/guides/iphone-screen-ring-light.html)
+- [Video redondo para Telegram y WhatsApp en el iPhone](https://artemleonich.github.io/lux-support/es-mx/guides/round-video-telegram-whatsapp.html)
+- [Estudio con varios iPhone y un asistente de luz con IA](https://artemleonich.github.io/lux-support/es-mx/guides/multi-iphone-studio-softbox-ai-lighting.html)
+
+### Português (Brasil)
+- [Lux – Ring light e espelho para iPhone e iPad](https://artemleonich.github.io/lux-support/pt-br/)
+- [Suporte do Lux para iPhone e iPad](https://artemleonich.github.io/lux-support/pt-br/support.html)
+- [Privacidade e análise local de fotos no Lux](https://artemleonich.github.io/lux-support/pt-br/privacy.html)
+- [Como usar o iPhone como ring light grátis](https://artemleonich.github.io/lux-support/pt-br/guides/iphone-screen-ring-light.html)
+- [Vídeo redondo para Telegram e WhatsApp no iPhone](https://artemleonich.github.io/lux-support/pt-br/guides/round-video-telegram-whatsapp.html)
+- [Estúdio com vários iPhones e assistente de luz com IA](https://artemleonich.github.io/lux-support/pt-br/guides/multi-iphone-studio-softbox-ai-lighting.html)
+
+### 日本語
+- [Lux – iPhoneとiPadの自撮りライトとミラー](https://artemleonich.github.io/lux-support/ja/)
+- [Luxのサポート – iPhoneとiPad](https://artemleonich.github.io/lux-support/ja/support.html)
+- [Luxのプライバシーと端末内写真解析](https://artemleonich.github.io/lux-support/ja/privacy.html)
+- [iPhoneの画面を無料のリングライトにする方法](https://artemleonich.github.io/lux-support/ja/guides/iphone-screen-ring-light.html)
+- [TelegramとWhatsAppに送る丸い動画の撮り方](https://artemleonich.github.io/lux-support/ja/guides/round-video-telegram-whatsapp.html)
+- [複数のiPhoneとオフラインAIで照明を組む方法](https://artemleonich.github.io/lux-support/ja/guides/multi-iphone-studio-softbox-ai-lighting.html)
+
+### 한국어
+- [Lux – iPhone과 iPad용 셀카 조명 및 거울](https://artemleonich.github.io/lux-support/ko/)
+- [iPhone 및 iPad용 Lux 지원](https://artemleonich.github.io/lux-support/ko/support.html)
+- [Lux 개인정보 처리 및 기기 내 사진 분석](https://artemleonich.github.io/lux-support/ko/privacy.html)
+- [iPhone을 무료 링 라이트로 사용하는 방법](https://artemleonich.github.io/lux-support/ko/guides/iphone-screen-ring-light.html)
+- [Telegram과 WhatsApp에 보낼 원형 영상 촬영하기](https://artemleonich.github.io/lux-support/ko/guides/round-video-telegram-whatsapp.html)
+- [여러 iPhone과 오프라인 AI로 스튜디오 만들기](https://artemleonich.github.io/lux-support/ko/guides/multi-iphone-studio-softbox-ai-lighting.html)
+
+### 简体中文
+- [Lux – iPhone 和 iPad 自拍补光灯与化妆镜](https://artemleonich.github.io/lux-support/zh-hans/)
+- [iPhone 和 iPad 版 Lux 支持](https://artemleonich.github.io/lux-support/zh-hans/support.html)
+- [Lux 隐私和设备端照片分析](https://artemleonich.github.io/lux-support/zh-hans/privacy.html)
+- [如何用 iPhone 屏幕做免费环形灯](https://artemleonich.github.io/lux-support/zh-hans/guides/iphone-screen-ring-light.html)
+- [用 iPhone 为 Telegram 和 WhatsApp 拍圆形视频](https://artemleonich.github.io/lux-support/zh-hans/guides/round-video-telegram-whatsapp.html)
+- [用多部 iPhone 和离线 AI 布置摄影棚灯光](https://artemleonich.github.io/lux-support/zh-hans/guides/multi-iphone-studio-softbox-ai-lighting.html)

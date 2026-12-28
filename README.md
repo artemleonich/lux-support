@@ -1,5 +1,7 @@
 <h1 align="center">Lux — Light &amp; Color Tool</h1>
 
+[Lux · English](https://artemleonich.github.io/lux-support/)  ·  [Lux · Русский](https://artemleonich.github.io/lux-support/ru/)
+
 <p align="center"><strong>Light, color, and a little studio in your pocket.</strong></p>
 
 <p align="center">
