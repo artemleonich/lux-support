@@ -22,7 +22,8 @@ if (demo) {
     current = (index + slides.length) % slides.length;
     buttons.forEach((button, n) => {
       button.setAttribute('aria-pressed', String(current === n));
-      slides[n].hidden = current !== n;
+            slides[n].hidden = current !== n;
+      demo.querySelectorAll(".slide-caption > div")[n].hidden = current !== n;
     });
     if (focus) buttons[current].focus({preventScroll: true});
   }
@@ -70,3 +71,25 @@ if (demo) {
   slider.addEventListener('input', illuminate);
   sample.hidden = false;
 }
+
+// Directory URLs resolve on GitHub Pages. Finder previews need an explicit filename.
+if (location.protocol === 'file:') {
+  for (const anchor of document.querySelectorAll('a[href]')) {
+    const href = anchor.getAttribute('href');
+    if (!href || /^[a-z][a-z0-9+.-]*:|^\/\//i.test(href)) continue;
+    const url = new URL(href, document.baseURI);
+    if (url.protocol === 'file:' && url.pathname.endsWith('/')) {
+      url.pathname += 'index.html';
+      anchor.href = url.href;
+    }
+  }
+}
+
+
+// Preserve normal fragment links and make the answer visible when opening a specific help topic.
+function revealTopic() {
+  const el = document.getElementById(location.hash.slice(1));
+  if (el instanceof HTMLDetailsElement && el.closest('#faq')) el.open = true;
+}
+window.addEventListener('hashchange', revealTopic);
+revealTopic();
