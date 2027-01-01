@@ -2,7 +2,7 @@
 
 [Lux · English](https://artemleonich.github.io/lux-support/privacy.html)  ·  [Lux · Русский](https://artemleonich.github.io/lux-support/ru/privacy.html)
 
-Last updated / Обновлено: 25 September 2026 / 25 сентября 2026
+Last updated / Обновлено: 1 January 2027 / 1 января 2027
 
 ## English
 
@@ -43,6 +43,8 @@ When you tap **Copy HEX**, Lux places the selected color code on the system clip
 If you email support, the developer receives your email address and the information you choose to include. This correspondence is used to respond to and resolve your request, and is retained only as needed for that purpose or applicable legal obligations. Email is handled by the sending and receiving email providers. You can contact the developer to request deletion of support correspondence.
 
 This public documentation is hosted by GitHub. Visiting it is separate from using the app and is subject to [GitHub's Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
+
+This website uses Umami without cookies to measure visits, referring domains and clicks on App Store links. The app sends no data to Umami. [Website analytics](https://artemleonich.github.io/lux-support/privacy.html#site-analytics).
 
 ### Contact and updates
 
@@ -89,6 +91,8 @@ Lux сохраняет избранные цвета, выбранные нас�
 Если вы пишете в поддержку, разработчик получает адрес вашей электронной почты и сведения, которые вы решили включить в письмо. Переписка используется для ответа и решения вашего вопроса и хранится только пока нужна для этой цели или исполнения применимых требований закона. Письма обрабатываются почтовыми сервисами отправителя и получателя. Можно обратиться к разработчику с просьбой удалить переписку с поддержкой.
 
 Эта публичная документация размещена на GitHub. Её посещение происходит отдельно от использования приложения и регулируется [политикой конфиденциальности GitHub](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
+
+На сайте мы используем Umami без файлов cookie. Сервис считает посещения и нажатия на ссылки App Store, показывает страны и сайты, откуда приходят посетители. Приложение не отправляет данные в Umami. [Статистика сайта](https://artemleonich.github.io/lux-support/ru/privacy.html#site-analytics).
 
 ### Контакты и обновления
 
